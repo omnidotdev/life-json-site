@@ -2,6 +2,9 @@
  * Application configuration
  */
 const app = {
+  // Product id in the omni-api catalog SSOT (`catalog/products.ts` `id`).
+  // `bun brand:sync` pulls this product's logo kit into `public/brand`
+  productId: "life-json",
   name: "life.json",
   description:
     "A composable JSON schema for your digital identity. Own your data. Take it anywhere.",
