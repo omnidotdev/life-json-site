@@ -8,7 +8,7 @@ const knipConfig: KnipConfig = {
   entry: ["src/routes/**/*.{ts,tsx}", "src/router.tsx"],
   project: ["src/**/*.{ts,tsx,css}"],
   ignoreExportsUsedInFile: true,
-  ignore: ["**/*.gen.*"],
+  ignore: ["**/*.gen.*", "**/*.test.{ts,tsx}"],
   tags: ["-knipignore"],
 };
 
